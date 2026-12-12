@@ -373,7 +373,10 @@ code{font:430 .91em/1.4 var(--mono);letter-spacing:0}
 
 .game-frame{flex:0 0 var(--panel);aspect-ratio:16/9;scroll-snap-align:start;scroll-snap-stop:always}
 .game-frame img{object-fit:cover}
-.game-frame:nth-child(4) img{object-fit:contain}
+.game-frame.globe{background:#080622}
+.game-frame.globe img{object-fit:contain}
+.game-frame.overhead i{top:13px;bottom:auto}
+.play-note{max-width:68ch;margin-top:20px;font-size:clamp(16px,1.31vw,19px);line-height:1.45;letter-spacing:-.02em;color:var(--dim);text-wrap:balance}
 .game-frame:focus-visible{outline-offset:-4px;outline-color:var(--ink)}
 @media(max-width:1100px){
   .size-switch button,.price-events button{padding-inline:12px}
@@ -444,6 +447,8 @@ code{font:430 .91em/1.4 var(--mono);letter-spacing:0}
   .slides-nav .stamp{display:none}
   .game-carousel .group-head{margin-bottom:18px}
   .game-frame i{width:29px;height:29px;bottom:9px;right:9px}
+  .game-frame.overhead i{top:9px}
+  .play-note{margin-top:16px;text-wrap:pretty}
 }
 @media(max-width:380px){
   .group-head:has(.report-source){flex-wrap:wrap;gap:8px}

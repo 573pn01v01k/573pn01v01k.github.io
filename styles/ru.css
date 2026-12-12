@@ -71,7 +71,7 @@
  #menu{gap:7px}
 }
 @media(max-width:365px){
- .identity{font-size:14px;gap:6px}.actions{font-size:12px;gap:10px}#menu i{display:none}
+ .identity{font-size:14px;gap:6px}.actions{font-size:12px;gap:10px}
  .glider{width:15px;height:15px}
  .price-events button,.size-switch button{font-size:12px;padding-inline:8px}
  .cost-x #cost-heading{font-size:19px}

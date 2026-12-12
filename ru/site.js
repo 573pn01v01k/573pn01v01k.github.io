@@ -198,7 +198,7 @@
       <h3>${d(a.title)} ${u()}</h3>
       <p>${e}</p>
     </div>
-  </a>`}function Ke(){const t=h.item["pl-games"].gallery;return`<header class="page-head"><h1>Вне работы</h1></header>
+  </a>`}function Ke(){const t=h.item["pl-games"];return`<header class="page-head"><h1>Вне работы</h1></header>
    <section>
     ${A("Хакатоны")}
     <div class="pair builds">
@@ -212,8 +212,9 @@
       <button type="button" aria-controls="game-reel" aria-label="Предыдущий кадр">${u("prev")}</button>
       <button type="button" aria-controls="game-reel" aria-label="Следующий кадр">${u("next")}</button></div>`)}
     <div id="game-reel">
-     ${t.map((e,a)=>J("pl-games",a,"play","game-frame",e.caption)).join("")}
+     ${t.gallery.map((e,a)=>J("pl-games",a,"play",e.frame?"game-frame "+d(e.frame):"game-frame",e.caption,a<2)).join("")}
     </div>
+    <p class="play-note">${d(t.one_liner)} ${d(t.body)}</p>
    </section>
    <section class="page-block">
     ${A("Другие проекты")}

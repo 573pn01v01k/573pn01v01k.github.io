@@ -192,7 +192,6 @@ html:has(dialog[open]),html:has(.cost-x:not([hidden])){overflow:hidden;scrollbar
 }
 @media(max-width:365px){
   .identity{font-size:15px;gap:7px}.actions{gap:14px}.bar{font-size:13px}
-  #menu span{display:none}#menu{width:28px;justify-content:flex-end}
   .showpiece .position b{font-size:16px}.showpiece .stamp{font-size:11px}
   .colophon{font-size:10px}.cost-btn{padding:6px}
 }
@@ -204,4 +203,8 @@ html:has(dialog[open]),html:has(.cost-x:not([hidden])){overflow:hidden;scrollbar
 .headline .dek{max-width:25.5em}
 @media(min-width:931px) and (max-width:1120px){.actions{gap:17px}.navigation{gap:20px}}
 @media(max-width:440px){.actions{gap:15px}.actions .lang{font-size:11.5px}}
-@media(max-width:370px){.identity{font-size:14px;gap:6px}.glider{width:16px;height:16px}.actions{gap:11px;font-size:13px}.actions .cv svg{display:none}#menu i{display:none}#menu{gap:0;min-width:auto}}
+@media(max-width:370px){
+  .identity{font-size:14px;gap:6px}.glider{width:16px;height:16px}
+  .actions{gap:11px;font-size:13px}.actions .cv svg,#menu span{display:none}
+  #menu{width:32px;justify-content:flex-end}
+}

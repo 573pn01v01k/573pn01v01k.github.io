@@ -198,7 +198,7 @@
       <h3>${d(a.title)} ${p()}</h3>
       <p>${t}</p>
     </div>
-  </a>`}function Yt(){const e=u.item["pl-games"].gallery;return`<header class="page-head"><h1>Free time</h1></header>
+  </a>`}function Yt(){const e=u.item["pl-games"];return`<header class="page-head"><h1>Free time</h1></header>
    <section>
     ${A("Hackathons")}
     <div class="pair builds">
@@ -212,8 +212,9 @@
       <button type="button" aria-controls="game-reel" aria-label="Previous screenshot">${p("prev")}</button>
       <button type="button" aria-controls="game-reel" aria-label="Next screenshot">${p("next")}</button></div>`)}
     <div id="game-reel">
-     ${e.map((t,a)=>Z("pl-games",a,"play","game-frame",t.caption)).join("")}
+     ${e.gallery.map((t,a)=>Z("pl-games",a,"play",t.frame?"game-frame "+d(t.frame):"game-frame",t.caption,a<2)).join("")}
     </div>
+    <p class="play-note">${d(e.one_liner)} ${d(e.body)}</p>
    </section>
    <section class="page-block">
     ${A("Other projects")}
